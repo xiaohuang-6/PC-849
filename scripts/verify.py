@@ -812,6 +812,66 @@ def run_theorem_2():
             "nu_upper_bound_formula": bound if math.isfinite(bound) else None,
         })
 
+    # 6. Theorem 2C converse helper checks: exact tr((T_b M_u^p)^2) identity, f_b(K_A)/f_b^{-1}(K_R) convergence, FS derivative
+    al_s, be_s, ga_s, de_s, lp_s, lm_s = sp.symbols("al be ga de lp_s lm_s")
+    Tb_s = sp.Matrix([[al_s, be_s], [ga_s, de_s]])
+    for p_pw in (1, 2, 3, 5):
+        Mp_s = sp.diag(lp_s ** p_pw, lm_s ** p_pw)
+        rhs_s = al_s ** 2 * lp_s ** (2 * p_pw) + 2 * be_s * ga_s * (lp_s * lm_s) ** p_pw + de_s ** 2 * lm_s ** (2 * p_pw)
+        assert sp.simplify(((Tb_s * Mp_s) ** 2).trace() - rhs_s) == 0
+
+    z_cv = mp.mpc("1.85", "0.72")
+    def T_cv(b):
+        return mp.matrix([[z_cv, -b], [1, 0]])
+    def Mw_cv(w):
+        M = mp.eye(2)
+        for b in w:
+            M = T_cv(b) * M
+        return M
+    def ev_cv(M):
+        tr = M[0, 0] + M[1, 1]
+        dt = M[0, 0] * M[1, 1] - M[0, 1] * M[1, 0]
+        d = mp.sqrt(tr * tr - 4 * dt)
+        l1, l2 = (tr + d) / 2, (tr - d) / 2
+        if abs(l1) < abs(l2):
+            l1, l2 = l2, l1
+        def v(l):
+            if abs(M[0, 0] - l) + abs(M[0, 1]) >= abs(M[1, 0]) + abs(M[1, 1] - l):
+                return mp.matrix([-M[0, 1], M[0, 0] - l])
+            return mp.matrix([M[1, 1] - l, -M[1, 0]])
+        return l1, l2, v(l1), v(l2)
+    def d_fs_mp(v1, v2):
+        n1 = mp.sqrt(abs(v1[0]) ** 2 + abs(v1[1]) ** 2)
+        n2 = mp.sqrt(abs(v2[0]) ** 2 + abs(v2[1]) ** 2)
+        return abs(v1[0] * v2[1] - v1[1] * v2[0]) / (n1 * n2)
+
+    u_cv, b_cv = [1, -1, 1], -1
+    _, _, up_cv, um_cv = ev_cv(Mw_cv(u_cv))
+    fb_up_cv = T_cv(b_cv) * up_cv
+    fbinv_um_cv = T_cv(b_cv) ** (-1) * um_cv
+    inv_conv = []
+    for k_pw in (5, 10, 20):
+        _, _, ak_cv, _ = ev_cv(Mw_cv(u_cv * k_pw + [b_cv]))
+        _, _, _, rk_cv = ev_cv(Mw_cv([b_cv] + u_cv * k_pw))
+        inv_conv.append({
+            "k": k_pw,
+            "d_fs_fwd": float(d_fs_mp(ak_cv, fb_up_cv)),
+            "d_fs_bwd": float(d_fs_mp(rk_cv, fbinv_um_cv)),
+        })
+    assert inv_conv[-1]["d_fs_fwd"] < inv_conv[0]["d_fs_fwd"] * 1e-20
+    assert inv_conv[-1]["d_fs_bwd"] < inv_conv[0]["d_fs_bwd"] * 1e-20
+
+    M_fs = Mw_cv([1, -1, 1, 1])
+    v_fs = mp.matrix([mp.mpc("0.8", "0.3"), mp.mpc("0.5", "-0.1")])
+    v_fs = v_fs / mp.sqrt(abs(v_fs[0]) ** 2 + abs(v_fs[1]) ** 2)
+    x_fs = v_fs[0] / v_fs[1]
+    fx_fs = (M_fs[0, 0] * x_fs + M_fs[0, 1]) / (M_fs[1, 0] * x_fs + M_fs[1, 1])
+    dfdx = (M_fs[0, 0] * M_fs[1, 1] - M_fs[0, 1] * M_fs[1, 0]) / (M_fs[1, 0] * x_fs + M_fs[1, 1]) ** 2
+    fs_deriv = abs(dfdx) * (1 + abs(x_fs) ** 2) / (1 + abs(fx_fs) ** 2)
+    Mv_fs = M_fs * v_fs
+    fs_deriv_err = float(abs(fs_deriv - 1 / (abs(Mv_fs[0]) ** 2 + abs(Mv_fs[1]) ** 2)))
+    assert fs_deriv_err < 1e-75
+
     return {
         "plucker_symbolic_verified": True,
         "resultants_r_p_m_pm": [res_p_m, res_p_pm, res_m_pm],
@@ -821,6 +881,9 @@ def run_theorem_2():
         "heteroclinic_z0": [float(het_z0.real), float(het_z0.imag)] if het_z0 is not None else None,
         "rouche_convergence": rouche_conv,
         "spliced_checks_80dps": spliced_checks,
+        "converse_invariance_convergence_80dps": inv_conv,
+        "converse_tr_sq_symbolic_verified": True,
+        "converse_fs_deriv_err": fs_deriv_err,
     }
 
 

@@ -214,6 +214,25 @@
     ]
   },
   "theorem_2": {
+    "converse_fs_deriv_err": 5.765264500204192e-82,
+    "converse_invariance_convergence_80dps": [
+      {
+        "d_fs_bwd": 1.6680513056296432e-09,
+        "d_fs_fwd": 3.335171553123273e-10,
+        "k": 5
+      },
+      {
+        "d_fs_bwd": 1.5310656065119675e-17,
+        "d_fs_fwd": 3.061276614391591e-18,
+        "k": 10
+      },
+      {
+        "d_fs_bwd": 1.2899194578525192e-33,
+        "d_fs_fwd": 2.579118918207984e-34,
+        "k": 20
+      }
+    ],
+    "converse_tr_sq_symbolic_verified": true,
     "cross_ratio_acb": {
       "abs_c_plus": 1.0048570564545618,
       "plucker_err": 5.24359058471832e-79,
