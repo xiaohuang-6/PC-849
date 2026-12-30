@@ -1,0 +1,162 @@
+{
+  "claims": [
+    {
+      "claim": "Unit disk D subset Sigma and D4 symmetry; real/imaginary axes [-2,2] and i[-2,2] belong to periodic spectra",
+      "evidence": "tr(M_+(1))=1 in [-2,2], tr(M_-(i))=i in i[-2,2]; D4-symmetric periodic grid populated",
+      "method": "checked_by_calculation",
+      "passed": true,
+      "source": "arXiv:1003.3946v3"
+    },
+    {
+      "claim": "Original conjecture clos(sigma_infty) = clos(pi_infty) = Sigma, simply connected, closure of interior, fractal boundary",
+      "evidence": "Inspected extracted text of arXiv:1003.3946v3 Section 1/Conjecture",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "arXiv:1003.3946v3"
+    },
+    {
+      "claim": "Superdiagonal signs can be gauged to all +1 while keeping subdiagonal in {-1,+1}",
+      "evidence": "Diagonal sign conjugation exact on 5x5 test matrix",
+      "method": "checked_by_calculation",
+      "passed": true,
+      "source": "arXiv:1412.1724v2"
+    },
+    {
+      "claim": "Theorem 1: closure(sigma_infty) = closure(pi_infty) = Sigma_pi",
+      "evidence": "Visually read arXiv:1412.1724v2 p.1 (PNG) and extracted Theorem 1",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "arXiv:1412.1724v2"
+    },
+    {
+      "claim": "Corollary 5: periodic spectrum equals p_k^{-1}([-2,2]) (even) or p_k^{-1}(i[-2,2]) (odd)",
+      "evidence": "tr(M_{1,1}(2))=2 in [-2,2], tr(M_{1,-1}(1+i))=2i in i[-2,2]",
+      "method": "checked_by_calculation",
+      "passed": true,
+      "source": "arXiv:1412.1937v2"
+    },
+    {
+      "claim": "Theorem 7: p_k(A_c) ~ B (+) A_b for k=(u,-1,1) with p_k=p_{k_hat}, yielding Sigma subset p_k(Sigma) and p_k^{-1}(pi_infty) subset pi_infty",
+      "evidence": "Read extracted text of Theorem 7 and Corollary 8 of arXiv:1412.1937v2",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "arXiv:1412.1937v2"
+    },
+    {
+      "claim": "Lemma 3.5 P_m(lam) = lam U_{m-1}(lam/2), Table 1 (12 polynomials deg<=6), Lemma 5.1 deg-18 attracting fixed point in (1.215, 1.216)",
+      "evidence": "SymPy exact match for P_2..P_8; all 12 Table 1 entries verified; deg-18 x* in (1.215,1.216) certified by 80-dps Arb",
+      "method": "checked_by_calculation",
+      "passed": true,
+      "source": "arXiv:1509.00791v6"
+    },
+    {
+      "claim": "Corollary 5.2 bound |P_n(2)| = 2n for n=2..6",
+      "evidence": "Exact integer evaluation at lambda=2",
+      "method": "checked_by_calculation",
+      "passed": true,
+      "source": "arXiv:1509.00791v6"
+    },
+    {
+      "claim": "Section 3.1 cardinality |K_n| = 2^{ceil(n/2)-1} for n=2..11",
+      "evidence": "Exact palindrome count matches 2^{ceil(n/2)-1}",
+      "method": "checked_by_calculation",
+      "passed": true,
+      "source": "arXiv:1509.00791v6"
+    },
+    {
+      "claim": "Section 6 Open Problems 1-6 (including Conjecture 6: p^{-1}(Sigma) subset Sigma for all p in S) and p.23 uncertified deg-19 remark",
+      "evidence": "Visually inspected arXiv:1509.00791v6 pages 12, 13, 15, 23, 25, 26, 27 (PNGs)",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "arXiv:1509.00791v6"
+    },
+    {
+      "claim": "Gabel et al. (2024): Subword criteria for Hausdorff approximation of pseudospectra; does not resolve ordinary spectrum Sigma=P",
+      "evidence": "Primary metadata/abstract/text or public GitHub issue inspected directly",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "DOI:10.1007/s11785-023-01448-3 (arXiv:2209.11613v2)"
+    },
+    {
+      "claim": "Chandler-Wilde, Chonchaiya, Lindner (2024): Inclusion sets Gamma_{n,eps} and SCI=1 framework for band-dominated operators",
+      "evidence": "Primary metadata/abstract/text or public GitHub issue inspected directly",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "DOI:10.4171/JST/514 (arXiv:2401.03984v3)"
+    },
+    {
+      "claim": "Colbrook (2020, Math. Comp. 89, 737-766): Crossref metadata verified; periodic finite sections converge to pseudospectrum (open preprint not hosted on arXiv)",
+      "evidence": "Primary metadata/abstract/text or public GitHub issue inspected directly",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "DOI:10.1090/mcom/3475"
+    },
+    {
+      "claim": "Band, Beckus, Pogorzelski, Tenenbaum (2024/2025): Periodic approximation for substitution systems on Lie groups; distinct setting from random i.i.d. signs",
+      "evidence": "Primary metadata/abstract/text or public GitHub issue inspected directly",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "arXiv:2408.09282v2"
+    },
+    {
+      "claim": "Chandler-Wilde, Lindner, Seifert (Jul 2026): Localisation of pseudospectra on countable Abelian groups; pseudospectral error control",
+      "evidence": "Primary metadata/abstract/text or public GitHub issue inspected directly",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "arXiv:2607.29354v1"
+    },
+    {
+      "claim": "Blattner (Nov 2026): Proof of Corless's conjecture on nilpotent skew-symmetric tridiagonal Bohemian matrices (related to finite Feinberg-Zee sections)",
+      "evidence": "Primary metadata/abstract/text or public GitHub issue inspected directly",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "arXiv:2611.25266v1"
+    },
+    {
+      "claim": "Buchinger, Lindner, Wittig (Nov 2026): Localizing spectra/pseudospectra of unbounded operators on locally compact groups",
+      "evidence": "Primary metadata/abstract/text or public GitHub issue inspected directly",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "arXiv:2611.34335v1"
+    },
+    {
+      "claim": "Yiheng Fang (Dec 2026, preprint): Component dichotomy on C\\P, partial Sigma subset P, and Sigma = clos(int(Sigma)); Conjecture 1 (Sigma=P) remains open",
+      "evidence": "Primary metadata/abstract/text or public GitHub issue inspected directly",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "hexagon:2612.08434v1"
+    },
+    {
+      "claim": "Junqing Wang (proposer): Original PC-849 statement",
+      "evidence": "Primary metadata/abstract/text or public GitHub issue inspected directly",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "OpenRSI issue #198"
+    },
+    {
+      "claim": "DTitovAI (accepted Dec 2026): Partial result proving partial Sigma subset P, component obstruction, finite-period exterior-resolvent bound",
+      "evidence": "Primary metadata/abstract/text or public GitHub issue inspected directly",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "OpenRSI issue #325"
+    },
+    {
+      "claim": "QingyunQian (accepted Dec 2026): Certified global Bloch net verifier proving eps=1/5 cover with period <= 10",
+      "evidence": "Primary metadata/abstract/text or public GitHub issue inspected directly",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "OpenRSI issue #1544"
+    },
+    {
+      "claim": "fykuang02 (accepted Dec 2026): Diagonal finite-section inverse criterion and analytic endpoint matching dichotomy on filled holes",
+      "evidence": "Primary metadata/abstract/text or public GitHub issue inspected directly",
+      "method": "manual_reading_only",
+      "passed": null,
+      "source": "OpenRSI issue #5740"
+    }
+  ],
+  "n_calc_passed": 6,
+  "n_checked_by_calculation": 6,
+  "n_manual_reading_only": 16,
+  "n_total_claims": 22
+}

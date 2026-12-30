@@ -1,0 +1,152 @@
+{
+  "rejected": 36,
+  "tests": [
+    {
+      "name": "t1_non_palindrome_len3",
+      "rejected": true
+    },
+    {
+      "name": "t1_non_palindrome_len4",
+      "rejected": true
+    },
+    {
+      "name": "t1_bad_sign_in_u",
+      "rejected": true
+    },
+    {
+      "name": "t1_wrong_p_coeffs_const",
+      "rejected": true
+    },
+    {
+      "name": "t1_wrong_p_coeffs_mid",
+      "rejected": true
+    },
+    {
+      "name": "t1_wrong_q_coeffs",
+      "rejected": true
+    },
+    {
+      "name": "t1_u_not_list",
+      "rejected": true
+    },
+    {
+      "name": "t1_missing_p_coeffs",
+      "rejected": true
+    },
+    {
+      "name": "t2_inside_unit_disk_nonhyp",
+      "rejected": true
+    },
+    {
+      "name": "t2_on_real_axis_spectrum",
+      "rejected": true
+    },
+    {
+      "name": "t2_on_imag_axis_spectrum",
+      "rejected": true
+    },
+    {
+      "name": "t2_parabolic_trace_2",
+      "rejected": true
+    },
+    {
+      "name": "t2_bad_z_string",
+      "rejected": true
+    },
+    {
+      "name": "t2_missing_v",
+      "rejected": true
+    },
+    {
+      "name": "t3_empty_disks",
+      "rejected": true
+    },
+    {
+      "name": "t3_zero_radius",
+      "rejected": true
+    },
+    {
+      "name": "t3_negative_radius",
+      "rejected": true
+    },
+    {
+      "name": "t3_pole_zero_inside_disk",
+      "rejected": true
+    },
+    {
+      "name": "t3_wrong_transition_target",
+      "rejected": true
+    },
+    {
+      "name": "t3_oob_transition_index",
+      "rejected": true
+    },
+    {
+      "name": "t3_transitions_length_mismatch",
+      "rejected": true
+    },
+    {
+      "name": "t3_shift_z_into_spectrum",
+      "rejected": true
+    },
+    {
+      "name": "t3_inflate_radius_overlap_Cp",
+      "rejected": true
+    },
+    {
+      "name": "t3_invalid_q_exp_zero",
+      "rejected": true
+    },
+    {
+      "name": "t4_deg18_wrong_root_center",
+      "rejected": true
+    },
+    {
+      "name": "t4_deg19_wrong_root_center",
+      "rejected": true
+    },
+    {
+      "name": "t4_repelling_fp_P3",
+      "rejected": true
+    },
+    {
+      "name": "t4_root_zero_inside_unit_disk",
+      "rejected": true
+    },
+    {
+      "name": "t4_deg18_at_bad_neg_window",
+      "rejected": true
+    },
+    {
+      "name": "schema_empty_object",
+      "rejected": true
+    },
+    {
+      "name": "schema_truncated_json",
+      "rejected": true
+    },
+    {
+      "name": "schema_unexpected_extra_key",
+      "rejected": true
+    },
+    {
+      "name": "schema_missing_key",
+      "rejected": true
+    },
+    {
+      "name": "manifest_sha256_mismatch",
+      "rejected": true
+    },
+    {
+      "exit_code": 2,
+      "name": "runtime_refuse_python_dash_O_exit2",
+      "rejected": true
+    },
+    {
+      "exit_code": 2,
+      "name": "runtime_refuse_PYTHONOPTIMIZE_1_exit2",
+      "rejected": true
+    }
+  ],
+  "total_tests": 36
+}

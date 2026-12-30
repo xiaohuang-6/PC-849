@@ -1,0 +1,37 @@
+{
+  "files": {
+    "data/crosscheck.json": {
+      "bytes": 1048,
+      "sha256": "8b606a543cbb3e5d769a93abec6c80123747d97b278141e879160b976ebd7617"
+    },
+    "data/multicone_certs.json": {
+      "bytes": 6242,
+      "sha256": "061f540c891c562d180689ab2cd35a85a8b22b80693f4d5223ac8785caf351a8"
+    },
+    "data/p12_grid_mask.json": {
+      "bytes": 40046,
+      "sha256": "7179ea3374b70999d344bc8c11f1c07467a39462c549354bc6f74303b8df4d36"
+    },
+    "data/results.json": {
+      "bytes": 14824,
+      "sha256": "e3e86141bf588ea1ae004cbbac365fada0c8e574481843639bcb0d9525372f10"
+    },
+    "data/source_audit.json": {
+      "bytes": 7576,
+      "sha256": "1b49ef558ae207ab0fe5733455a4b4e53aeb209bf1805394e52fe6f681f0f872"
+    },
+    "data/tamper_report.json": {
+      "bytes": 2848,
+      "sha256": "ec900b79e44f6f30a0f88f9633ff815988b5f1f178b7fda627545bf9ac6553f1"
+    },
+    "figures/fz_periodic_and_multicone.png": {
+      "bytes": 162277,
+      "sha256": "513e0fb95c06f4e40b760023ebf62eebb0e36268ccd745001522260944edd8de"
+    },
+    "figures/theorem1_theorem2_checks.png": {
+      "bytes": 113093,
+      "sha256": "152050201f670f00c6400d59a481e46e4706ac413a8e2f05ec5226f0f528a137"
+    }
+  },
+  "schema_version": "pc849-manifest-v1"
+}

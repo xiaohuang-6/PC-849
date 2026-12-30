@@ -1,0 +1,12 @@
+{"step": 1, "event": "prior_art_check", "detail": "Queried OpenRSI-Foundation/physics-commons for PC-849/PC-000849/Feinberg-Zee; found #198, #325, #1544, #5740 plus preprint hexagon:2612.08434v1"}
+{"step": 2, "event": "source_fetch_and_bug_catch", "detail": "Fetched 10 queue/cited arXiv PDFs + hexagon:2612.08434v1; deleted unrelated arXiv:2612.08434 hit before extraction"}
+{"step": 3, "event": "visual_pdf_inspection", "detail": "Rendered and visually inspected PNGs of arXiv:1509.00791v6 pp.12,13,15,23,25,26,27, arXiv:1412.1724v2 p.1, and hexagon:2612.08434v1 p.1"}
+{"step": 4, "event": "theorem1_sympy_check", "detail": "Verified exact palindrome hub-site Schur complement for n=2..6 and non-palindrome failure (remainder 2*lambda)"}
+{"step": 5, "event": "theorem1_periodic_lift_fix", "detail": "Caught real-dtype ComplexWarning in np.poly subtraction; fixed to complex dtype and upgraded to 80-dps mpmath/flint.acb"}
+{"step": 6, "event": "theorem2_rigor_upgrade", "detail": "Replaced U_infty analytic continuation with resultant/gcd + continued-fraction centralizer proof for bounded components; upgraded spliced-vector check to 80-dps mpmath"}
+{"step": 7, "event": "theorem3_multicone_discovery", "detail": "Confirmed 1-step 45deg half-plane recovers |Re z|+|Im z|>2; found certified transition-disk multicones strictly inside diamond at 0.55+1.35i, 0.70+1.20i, 0.70+1.15i"}
+{"step": 8, "event": "theorem4_deg18_deg19_catch", "detail": "Caught manual u18 typo in crosscheck.cpp; exhaustively scanned 2009 distinct p in S (deg<=20) and certified deg-18 and deg-19 attracting fixed points"}
+{"step": 9, "event": "cpp17_fixes", "detail": "Added missing <array> include and fixed Sp matrix to [[-b,z],[0,1]] in crosscheck.cpp"}
+{"step": 10, "event": "repo_assembly", "detail": "Assembled proof.md, README.md, verify.py, crosscheck.cpp, audit_sources.py, tamper_tests.py (36 tests), make_figures.py, verify.sh, LICENSE"}
+{"step": 11, "event": "verify_fixes_from_64190812", "detail": "Fixed acb.sqrt branch cut via trace distance, word_poly_int w[1:-2] (62/62 exact vs tr(M_w); fixed T4 2-cycle err to 8.73e-37), removed duplicate p12_grid_mask blocks, and seeded T2 mp.findroot with leading Rouche asymptotic"}
+{"step": 12, "event": "verify_fix_from_64191839", "detail": "Removed unused iv_sub in crosscheck.cpp, fixed eps_seq off-by-one shift, tightened deg-19 IVT bracket, and added polyroots_safe for repeated roots (T1 lift 366/366 max_err=1.55e-71, T3 all 3 diamond-interior multicones PASS, C++17 PASS)"}
